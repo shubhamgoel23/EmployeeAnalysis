@@ -3,7 +3,7 @@ package org.example;
 import org.example.dto.Employee;
 import org.example.dto.ReportingLineViolation;
 import org.example.dto.SalaryViolation;
-import org.example.service.CSVReader;
+import org.example.util.CSVReader;
 import org.example.service.EmployeeService;
 
 import java.io.IOException;
